@@ -1,0 +1,20 @@
+version = '0.0.1-SNAPSHOT'
+description = 'BE Challenge'
+
+allprojects {
+  group = 'lab.jason'
+
+  repositories {
+	  mavenCentral()
+  }
+}
+
+subprojects {
+  apply plugin: 'java'
+
+  java {
+    toolchain {
+      languageVersion = JavaLanguageVersion.of(21)
+    }
+  }
+}
