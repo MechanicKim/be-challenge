@@ -1,3 +1,4 @@
 rootProject.name = 'be-challenge'
 
-include 'to-do-list'
+include 'services:to-do-list'
+include 'services:blog'
