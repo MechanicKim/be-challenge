@@ -17,4 +17,4 @@ spring:
 exchange:
   api:
     url: https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON
-    key: F0cDJL4qTCb2Cl8460P1hrcplKHZxaxU
+    key: ${EXIM_API_KEY}

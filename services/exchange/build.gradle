@@ -37,3 +37,11 @@ dependencies {
 tasks.named('test') {
 	useJUnitPlatform()
 }
+
+tasks {
+	bootRun {
+		args = [
+			'--spring.profiles.active=local'
+		]
+	}
+}
